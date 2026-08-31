@@ -1,0 +1,18 @@
+[project]
+name = "pebble"
+version = "0.1.0"
+description = "A toy language"
+authors = [
+    {name = "Igor Atakhanov",email = "embiggenerd@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pytest (>=9.1.1,<10.0.0)",
+    "ruff (>=0.16.5,<0.17.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
